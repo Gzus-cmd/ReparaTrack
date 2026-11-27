@@ -18,6 +18,8 @@ SQLAlchemy + SQLite + pytest**.
 | Manual de usuario | `docs/manual-usuario.md` |
 | Manual técnico | `docs/manual-tecnico.md` |
 | Plan de pruebas | `docs/plan-de-pruebas.md` |
+| Requisitos, HU y CP | `docs/requisitos-y-casos.md` |
+| Diseño y diagramas | `docs/diseno.md` |
 | Informe de tesis (APA7) | `docs/informes/Informe_Tesis_ReparaTrack.pdf` |
 | Informe de fases 1-3 | `docs/informes/Informe_Final_ReparaTrack.pdf` |
 | Presentacion del proyecto | `docs/informes/Presentacion_ReparaTrack_Testing.pdf` |
