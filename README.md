@@ -21,6 +21,7 @@ SQLAlchemy + SQLite + pytest**.
 | Informe de tesis (APA7) | `docs/informes/Informe_Tesis_ReparaTrack.pdf` |
 | Informe de fases 1-3 | `docs/informes/Informe_Final_ReparaTrack.pdf` |
 | Presentacion del proyecto | `docs/informes/Presentacion_ReparaTrack_Testing.pdf` |
+| Guia de exposicion | `docs/informes/Guia_Exposicion_ReparaTrack.pdf` |
 | Matriz de cobertura del curso | `docs/matriz-cobertura-curso.md` |
 | Diseño y decisiones (SDD) | `sdd/00-constitucion.md`, `01-spec.md`, `02-plan.md`, `03-tasks.md` |
 
