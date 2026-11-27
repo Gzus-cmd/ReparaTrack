@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Cifra o descifra un expediente de ReparaTrack con AES-256-GCM + Argon2id.
 
 Uso::
