@@ -5,8 +5,24 @@ trazabilidad completa por equipo y por cliente (recepción, diagnóstico, repara
 entrega, garantía y abandono). Desarrollado con SDD + TDD sobre **FastAPI +
 SQLAlchemy + SQLite + pytest**.
 
+- Repositorio: https://github.com/Gzus-cmd/ReparaTrack
 - Documentación de diseño: `sdd/` (constitución, spec, plan, tasks)
+- Matriz de cobertura del curso: `docs/matriz-cobertura-curso.md`
 - Código: `app/` · Pruebas: `tests/` · Datos: `reparatrack.db` (SQLite)
+
+## Documentación
+
+| Documento | Ruta |
+|---|---|
+| Manual de instalación | `docs/manual-instalacion.md` |
+| Manual de usuario | `docs/manual-usuario.md` |
+| Manual técnico | `docs/manual-tecnico.md` |
+| Plan de pruebas | `docs/plan-de-pruebas.md` |
+| Informe de tesis (APA7) | `docs/informes/Informe_Tesis_ReparaTrack.pdf` |
+| Informe de fases 1-3 | `docs/informes/Informe_Final_ReparaTrack.pdf` |
+| Presentacion del proyecto | `docs/informes/Presentacion_ReparaTrack_Testing.pdf` |
+| Matriz de cobertura del curso | `docs/matriz-cobertura-curso.md` |
+| Diseño y decisiones (SDD) | `sdd/00-constitucion.md`, `01-spec.md`, `02-plan.md`, `03-tasks.md` |
 
 ## 1. Arranque rápido
 
@@ -16,7 +32,7 @@ Requisitos: Python 3.11 o superior (la integración continua usa 3.14) y `pip`.
 # 1. Entorno virtual e instalación de dependencias
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-py -m pip install fastapi sqlalchemy jinja2 uvicorn pytest pytest-cov httpx ruff
+py -m pip install fastapi sqlalchemy jinja2 uvicorn pytest pytest-cov httpx ruff argon2-cffi cryptography
 
 # 2. Arranque en modo desarrollo (crea el esquema si no existe)
 py -m uvicorn app.main:create_app --factory --reload
